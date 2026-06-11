@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>总后台 - EA Cloud</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="admin-page">
+    <aside class="admin-side">
+      <a class="admin-logo" href="./index.html"><img src="./assets/logo-ea-cloud.svg" alt="EA Cloud" /><span>EA Cloud</span></a>
+      <nav class="admin-nav">
+        <a class="active">平台概览</a>
+        <strong>EA管理</strong><a>EA管理</a><a>EA版本</a>
+        <strong>参数模板</strong>
+        <strong>用户管理</strong><a>用户列表</a><a>用户组管理</a>
+        <strong>代理管理</strong><a>代理列表</a><a>代理等级</a>
+        <strong>订单管理</strong><a>订单列表</a><a>支付记录</a><a>退款管理</a>
+        <strong>授权中心</strong><a>授权记录</a><a>授权统计</a>
+        <strong>运行日志</strong>
+        <strong>内容审核</strong>
+        <strong>系统设置</strong><a>风控设置</a><a>系统配置</a><a>通知设置</a>
+      </nav>
+      <button>收起菜单</button>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-top">
+        <h1>总后台</h1>
+        <label><input placeholder="全局搜索：用户、EA、代理、订单、授权记录等" /><span></span></label>
+        <div><i></i><em>12</em><b></b><strong>超级管理员<small>平台所有者</small></strong></div>
+      </header>
+      <div class="admin-title-row"><h2>平台概览</h2><div><button>2025-05-14　至　2025-05-20</button><button>刷新</button></div></div>
+
+      <section class="admin-kpis">
+        <article><i></i><span>代理租户</span><strong>128</strong><small>总数　较上月 <b>+6</b></small></article>
+        <article><i></i><span>有效会员</span><strong>18,732</strong><small>较上周 <b>+652</b></small></article>
+        <article><i></i><span>运行中EA</span><strong>1,243</strong><small>较上周 <b>+89</b></small></article>
+        <article><i></i><span>今日订单</span><strong>562</strong><small>较昨日 <b>+37</b></small></article>
+        <article><i></i><span>待审核文案</span><strong>27</strong><small>较昨日 <b class="orange">+5</b></small></article>
+        <article><i></i><span>风险提示审核</span><strong>8</strong><small>较昨日 <b class="red">+2</b></small></article>
+      </section>
+
+      <section class="admin-layout">
+        <article class="admin-card quick-card">
+          <h2>快捷操作</h2>
+          <div><button>上传EA</button><button>新建参数模板</button><button>创建代理</button><button>查看授权记录</button><button>更多操作</button></div>
+        </article>
+        <article class="admin-card review-card">
+          <div class="admin-card-head"><h2>内容审核队列</h2><a>更多</a></div>
+          <div class="review-tabs"><span>待审核文案 (27)</span><span>已审核</span><span>已驳回</span></div>
+          <div class="review-list">
+            <p><strong>代理主页文案 <em>待审核</em></strong><span>代理：量化先锋（ID:10086）</span><button>查看</button></p>
+            <p><strong>代理主页文案 <em>待审核</em></strong><span>代理：智赢交易（ID:10072）</span><button>查看</button></p>
+            <p><strong>代理介绍文案 <em>待审核</em></strong><span>代理：稳赢科技（ID:10068）</span><button>查看</button></p>
+            <p><strong>推广页面文案 <em>待审核</em></strong><span>代理：汇智量化（ID:10059）</span><button>查看</button></p>
+            <p><strong>代理主页文案 <em>待审核</em></strong><span>代理：海纳交易（ID:10048）</span><button>查看</button></p>
+          </div>
+        </article>
+        <article class="admin-card product-card">
+          <div class="admin-card-head"><h2>EA产品管理</h2><button>新增EA</button></div>
+          <table class="admin-table">
+            <thead><tr><th>EA名称</th><th>类型</th><th>平台</th><th>最新版本</th><th>可用等级</th><th>可见代理</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td>TrendMaster Pro</td><td>趋势跟踪</td><td>MT4/MT5</td><td>v2.3.1</td><td>基础版，专业版，企业版</td><td>118</td><td><b>启用</b></td><td>查看　编辑　更多</td></tr>
+              <tr><td>Alpha Scalper</td><td>高频剥头皮</td><td>MT4</td><td>v1.8.4</td><td>专业版，企业版</td><td>96</td><td><b>启用</b></td><td>查看　编辑　更多</td></tr>
+              <tr><td>Breakout Hunter</td><td>突破交易</td><td>MT5</td><td>v1.6.7</td><td>基础版，专业版</td><td>109</td><td><b>启用</b></td><td>查看　编辑　更多</td></tr>
+              <tr><td>Grid Trader</td><td>网格交易</td><td>MT4/MT5</td><td>v2.0.2</td><td>专业版，企业版</td><td>87</td><td><b>启用</b></td><td>查看　编辑　更多</td></tr>
+              <tr><td>News Breakout</td><td>新闻突破</td><td>MT4</td><td>v1.4.5</td><td>基础版，专业版</td><td>72</td><td><b>启用</b></td><td>查看　编辑　更多</td></tr>
+              <tr><td>AI Trend Follow</td><td>智能跟随</td><td>MT5</td><td>v1.2.3</td><td>企业版</td><td>61</td><td><em>停用</em></td><td>查看　编辑　更多</td></tr>
+              <tr><td>Swing Analyzer</td><td>波段分析</td><td>MT4/MT5</td><td>v1.1.0</td><td>基础版</td><td>43</td><td><em>停用</em></td><td>查看　编辑　更多</td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="admin-card risk-review">
+          <div class="admin-card-head"><h2>风险提示审核</h2><a>更多</a></div>
+          <p>高频授权异常 <em>待处理</em><b>3</b></p>
+          <p>短时间内大量授权 <em>待处理</em><b>2</b></p>
+          <p>多账号共用授权 <em>待处理</em><b>2</b></p>
+          <p>授权环境异常 <em>待处理</em><b>1</b></p>
+          <a>进入风控设置</a>
+        </article>
+        <article class="admin-card line-card"><h2>授权使用统计（近7天）</h2><svg viewBox="0 0 560 170"><path d="M20 130L100 118L180 78L260 110L340 82L420 96L520 90" fill="none" stroke="#0B63F6" stroke-width="4"/><path d="M20 150L100 144L180 102L260 140L340 96L420 124L520 108" fill="none" stroke="#10B981" stroke-width="4"/></svg></article>
+        <article class="admin-card status-card"><h2>EA运行状态分布</h2><div class="admin-donut"><strong>1,243</strong><span>总数</span></div></article>
+      </section>
+      <footer class="admin-footer">© 2026 EA Cloud. 保留所有权利。　当前版本：v3.2.0　　帮助文档　　提交工单</footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EA Cloud - MT4/MT5 EA策略管理与授权平台</title>
+    <meta name="description" content="EA Cloud 用于集中管理 EA 下载、会员权限、账号授权、参数配置、信号提醒和运行数据。" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="EA Cloud 首页">
+        <img src="./assets/logo-ea-cloud.svg" alt="EA Cloud" />
+        <span>EA Cloud</span>
+      </a>
+      <nav class="main-nav" aria-label="首页导航">
+        <a href="#library">EA策略库</a>
+        <a href="#workflow">使用教程</a>
+        <a href="#plans">会员方案</a>
+        <a href="#risk">风险说明</a>
+        <a href="#agent">代理合作</a>
+      </nav>
+      <div class="top-actions">
+        <button class="btn btn-outline" onclick="location.href='./login.html'">登录</button>
+        <button class="btn btn-primary" onclick="location.href='./register.html'">注册</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">MT4 / MT5 EA STRATEGY CLOUD</p>
+          <h1>MT4/MT5 EA策略管理与授权平台</h1>
+          <p class="hero-subtitle">集中管理EA下载、会员权限、账号授权、参数配置、信号提醒和运行数据，让策略运营更清晰。</p>
+
+          <div class="value-grid">
+            <article>
+              <span class="line-icon shield"></span>
+              <div>
+                <strong>授权可控</strong>
+                <p>绑定交易账号、设备与会员权限，便于后续接入验证码和支付。</p>
+              </div>
+            </article>
+            <article>
+              <span class="line-icon grid"></span>
+              <div>
+                <strong>策略集中</strong>
+                <p>自动交易、信号提醒、量化策略统一展示，按会员等级开放。</p>
+              </div>
+            </article>
+            <article>
+              <span class="line-icon chart"></span>
+              <div>
+                <strong>数据追踪</strong>
+                <p>展示运行状态、提醒记录与核心指标，辅助用户持续评估。</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" onclick="location.href='#library'">查看EA策略库</button>
+            <button class="btn btn-outline btn-large" onclick="location.href='./register.html'">免费注册</button>
+            <button class="btn btn-ghost btn-large" onclick="location.href='./login.html'">登录控制台</button>
+          </div>
+        </div>
+
+        <section class="console-card hero-console-image-frame" aria-label="控制台宣传图">
+          <img src="./assets/console-preview.svg" alt="EA Cloud 策略运营概览宣传图" />
+        </section>
+      </section>
+
+      <section class="market-strip">
+        <div class="market-title">
+          <strong>市场信息</strong>
+          <span>用于辅助观察市场状态</span>
+        </div>
+        <article><span>EURUSD</span><strong>1.08745</strong><em class="down">-0.18%</em></article>
+        <article><span>GBPUSD</span><strong>1.26983</strong><em class="up">+0.23%</em></article>
+        <article><span>XAUUSD</span><strong>2,345.60</strong><em class="up">+0.41%</em></article>
+        <article><span>美国10年期国债</span><strong>4.42%</strong><em class="down">-0.03%</em></article>
+        <article><span>VIX恐慌指数</span><strong>13.21</strong><em class="down">-1.20%</em></article>
+        <div class="market-more"><small>数据源：公开市场</small><a>查看更多</a></div>
+      </section>
+
+      <section class="content-stack">
+        <article id="library" class="card library-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">STRATEGY LIBRARY</p>
+              <h2>EA策略库</h2>
+              <p>自动交易、信号提醒和未来量化策略统一纳入策略库，按平台、风险、会员等级和授权状态管理。</p>
+            </div>
+            <a>查看全部策略</a>
+          </div>
+
+          <div class="library-layout">
+            <div class="strategy-group active">
+              <span>01</span>
+              <strong>自动交易 EA</strong>
+              <p>趋势、突破、网格、剥头皮等自动执行策略。</p>
+            </div>
+            <div class="strategy-group">
+              <span>02</span>
+              <strong>信号提醒 EA</strong>
+              <p>只做信号、提醒和风控提示，适合人工确认。</p>
+            </div>
+            <div class="strategy-group upcoming">
+              <span>03</span>
+              <strong>量化策略专区</strong>
+              <p>预留因子模型、组合策略和多品种研究入口。</p>
+            </div>
+          </div>
+
+          <div class="ea-list">
+            <div class="ea-item">
+              <span class="ea-img trend">K</span>
+              <div>
+                <strong>TrendMaster Pro</strong>
+                <p>多周期趋势识别与移动止损，适合主流货币对和黄金趋势行情。</p>
+              </div>
+              <p class="tags"><em>趋势跟随</em><em>中低风险</em><em>黄金会员</em></p>
+              <b>MT4/MT5 <small>可授权</small></b>
+            </div>
+            <div class="ea-item">
+              <span class="ea-img scalper">A</span>
+              <div>
+                <strong>Alpha Scalper</strong>
+                <p>短线剥头皮策略，重点观察点差、滑点和低延迟交易环境。</p>
+              </div>
+              <p class="tags"><em>短线交易</em><em>高频提醒</em><em>黑钻会员</em></p>
+              <b>MT4/MT5 <small>可授权</small></b>
+            </div>
+            <div class="ea-item">
+              <span class="ea-img break">B</span>
+              <div>
+                <strong>Breakout Hunter</strong>
+                <p>识别关键价位突破和波动率扩张，用于捕捉行情启动阶段。</p>
+              </div>
+              <p class="tags"><em>突破策略</em><em>波动捕捉</em><em>白银会员</em></p>
+              <b>MT4 <small>可授权</small></b>
+            </div>
+            <div class="ea-item reserved">
+              <span class="ea-img quant">Q</span>
+              <div>
+                <strong>Quant Portfolio Lab</strong>
+                <p>未来接入量化组合、因子评分、回测报告和多品种策略管理。</p>
+              </div>
+              <p class="tags"><em>量化预留</em><em>组合策略</em><em>即将上线</em></p>
+              <b>MT5 <small>规划中</small></b>
+            </div>
+          </div>
+        </article>
+
+        <article id="workflow" class="card flow-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">USER GUIDE</p>
+              <h2>使用教程</h2>
+              <p>从下载安装到账号授权，再到参数配置和数据查看，首页先展示完整路径。</p>
+            </div>
+          </div>
+          <div class="flow-steps">
+            <div><span>1</span><i class="flow-icon blocks"></i><strong>选择策略</strong><p>浏览EA说明、适用品种、会员等级、风险标签和平台支持。</p></div>
+            <div><span>2</span><i class="flow-icon download"></i><strong>下载安装</strong><p>下载EA文件，复制到MT4/MT5指定目录并刷新导航器。</p></div>
+            <div><span>3</span><i class="flow-icon shield"></i><strong>绑定授权</strong><p>提交交易账号，线上部署后接入手机验证码与支付开通。</p></div>
+            <div><span>4</span><i class="flow-icon sliders"></i><strong>配置参数</strong><p>按教程设置手数、止损、止盈、交易时间和风控边界。</p></div>
+            <div><span>5</span><i class="flow-icon growth"></i><strong>查看数据</strong><p>跟踪运行状态、信号提醒、日志和策略表现。</p></div>
+          </div>
+        </article>
+
+        <article id="plans" class="card plan-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">MEMBERSHIP</p>
+              <h2>会员方案</h2>
+              <p>套餐用于控制策略下载、授权账号数量、数据能力和服务优先级，支付接口后续线上部署时接入。</p>
+            </div>
+            <a>查看权益说明</a>
+          </div>
+          <div class="plans">
+            <div class="plan silver">
+              <div class="plan-badge"><span>Ag</span><strong>稳健入门</strong></div>
+              <h3>白银会员</h3>
+              <p><span>¥</span>99<small>/月</small></p>
+              <ul>
+                <li>基础EA策略下载与授权</li>
+                <li>支持 1 个实盘账号绑定</li>
+                <li>基础参数模板与安装教程</li>
+                <li>查看运行状态和普通提醒</li>
+              </ul>
+              <button>选择白银</button>
+            </div>
+            <div class="plan featured gold">
+              <em>推荐</em>
+              <div class="plan-badge"><span>Au</span><strong>高级权益</strong></div>
+              <h3>黄金会员</h3>
+              <p><span>¥</span>299<small>/月</small></p>
+              <ul>
+                <li>开放更多自动交易EA</li>
+                <li>支持 5 个实盘账号绑定</li>
+                <li>高级参数模板和信号提醒</li>
+                <li>运行数据概览与优先支持</li>
+              </ul>
+              <button>选择黄金</button>
+            </div>
+            <div class="plan black">
+              <div class="plan-badge"><span>◆</span><strong>尊贵黑钻</strong></div>
+              <h3>黑钻会员</h3>
+              <p><span>¥</span>399<small>/月</small></p>
+              <ul>
+                <li>开放高阶EA和量化专区权限</li>
+                <li>支持 10 个实盘账号绑定</li>
+                <li>完整信号提醒与数据报告</li>
+                <li>专属服务、参数协助和快速响应</li>
+              </ul>
+              <button>选择黑钻</button>
+            </div>
+          </div>
+        </article>
+
+        <article id="contact" class="card contact-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">SERVICE CONTACT</p>
+              <h2>客服与联系方式</h2>
+              <p>平台默认展示总部客服。后期代理商开通独立站点后，可在后台上传自己的客服微信、电话、邮箱和二维码，用户进入代理站时自动展示代理商联系方式。</p>
+            </div>
+          </div>
+          <div class="contact-layout">
+            <div class="contact-main">
+              <strong>官方客服</strong>
+              <p>用于处理账号授权、会员开通、EA下载、参数配置和售后工单。</p>
+              <div class="contact-actions">
+                <button class="btn btn-primary btn-large">在线咨询</button>
+                <button class="btn btn-outline btn-large">提交工单</button>
+              </div>
+            </div>
+            <div class="contact-methods">
+              <div><span>微信客服</span><strong>上传二维码后显示</strong><small>适合代理站自定义展示</small></div>
+              <div><span>客服邮箱</span><strong>support@example.com</strong><small>用于订单、授权和技术问题</small></div>
+              <div><span>联系电话</span><strong>上线后填写</strong><small>可按代理商独立配置</small></div>
+              <div><span>服务时间</span><strong>工作日 10:00-18:00</strong><small>节假日以公告为准</small></div>
+            </div>
+          </div>
+        </article>
+
+        <article id="agent" class="card agent-card">
+          <div class="agent-copy">
+            <p class="eyebrow">AGENT PARTNER</p>
+            <h2>代理合作与白标运营</h2>
+            <p>为代理提供独立品牌站点、会员套餐配置、用户与订单管理、EA统一授权和数据统计能力。总部负责EA版本、授权规则、风控边界和内容审核，代理专注获客与服务。</p>
+            <div class="agent-actions">
+              <button class="btn btn-primary btn-large">申请代理合作</button>
+              <button class="btn btn-outline btn-large">查看合作方案</button>
+            </div>
+          </div>
+          <div class="agent-features">
+            <div><strong>独立品牌</strong><span>支持域名、Logo、站点名称、客服入口和页面内容配置。</span></div>
+            <div><strong>EA统一同步</strong><span>总部上传版本，代理站获得授权范围内的策略展示能力。</span></div>
+            <div><strong>会员与订单</strong><span>管理套餐展示、用户列表、订单记录和代理收益统计。</span></div>
+            <div><strong>合规审核</strong><span>推广内容、权益描述和风险提示进入总部审核流程。</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section id="risk" class="risk-bar">
+        <span class="risk-icon"></span>
+        <p>本平台仅提供软件工具与数据管理服务，不构成投资建议，不承诺收益。外汇、贵金属及差价合约交易存在风险，用户需自行评估并承担交易结果。</p>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <img src="./assets/logo-ea-cloud.svg" alt="EA Cloud" />
+          <div>
+            <strong>EA Cloud</strong>
+            <p>MT4/MT5 EA策略管理、授权与会员服务平台</p>
+          </div>
+        </div>
+        <div class="footer-columns">
+          <div>
+            <h3>平台信息</h3>
+            <a>关于我们</a>
+            <a>代理合作</a>
+            <a>服务范围</a>
+          </div>
+          <div>
+            <h3>合规文件</h3>
+            <a>风险揭示书</a>
+            <a>用户协议</a>
+            <a>隐私政策</a>
+          </div>
+          <div>
+            <h3>客户服务</h3>
+            <a>使用教程</a>
+            <a>常见问题</a>
+            <a>工单支持</a>
+          </div>
+          <div>
+            <h3>联系信息</h3>
+            <p>总部客服：support@example.com</p>
+            <p>代理商联系方式：后台独立配置</p>
+            <p>备案信息：上线部署后填写</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Copyright © 2026 EA Cloud. All rights reserved.</span>
+          <span>本站不提供投资咨询服务，所有策略展示仅为软件功能说明。</span>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

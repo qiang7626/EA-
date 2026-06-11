@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户控制台 - EA Cloud</title>
+    <meta name="description" content="EA Cloud 用户控制台，查看会员等级、EA运行状态、交易数据、提醒和快捷操作。" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="dashboard-page">
+    <aside class="dash-sidebar">
+      <a class="dash-brand" href="./index.html">
+        <img src="./assets/logo-ea-cloud.svg" alt="EA Cloud" />
+        <span>EA Cloud</span>
+      </a>
+      <nav class="dash-nav" aria-label="控制台导航">
+        <a class="active"><i class="nav-home"></i>概览</a>
+        <a><i class="nav-list"></i>EA策略库</a>
+        <a><i class="nav-ea"></i>我的EA</a>
+        <a><i class="nav-gear"></i>参数配置</a>
+        <a><i class="nav-card"></i>账号绑定</a>
+        <a><i class="nav-bell"></i>信号提醒</a>
+        <a><i class="nav-chart"></i>交易数据</a>
+        <a><i class="nav-pay"></i>会员订阅</a>
+        <a><i class="nav-help"></i>帮助中心</a>
+      </nav>
+      <div class="dash-risk-tip">
+        <i></i>
+        <div>
+          <strong>风险提示：</strong>
+          <span>历史表现不代表未来结果。</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="dash-main">
+      <header class="dash-topbar">
+        <h1>用户控制台</h1>
+        <label class="dash-search">
+          <input type="text" placeholder="搜索 EA、策略、账号或功能..." />
+          <span></span>
+        </label>
+        <div class="dash-userbar">
+          <button class="dash-notify"><span>12</span></button>
+          <div class="dash-avatar"></div>
+          <div class="dash-user">
+            <strong>张三</strong>
+            <em>黄金会员</em>
+          </div>
+          <button class="dash-down"></button>
+        </div>
+      </header>
+
+      <section class="dash-stat-grid">
+        <article class="dash-stat-card member">
+          <i></i>
+          <div>
+            <span>会员等级</span>
+            <strong>黄金会员 <b></b></strong>
+            <small>享受中级会员权益</small>
+          </div>
+        </article>
+        <article class="dash-stat-card">
+          <i class="calendar"></i>
+          <div>
+            <span>到期时间</span>
+            <strong>2025-08-15</strong>
+            <small>剩余 45 天到期</small>
+          </div>
+        </article>
+        <article class="dash-stat-card">
+          <i class="accounts"></i>
+          <div>
+            <span>已绑定账号</span>
+            <strong class="green">3 / 5</strong>
+            <small>MT4 2 个 / MT5 1 个</small>
+          </div>
+        </article>
+        <article class="dash-stat-card">
+          <i class="running"></i>
+          <div>
+            <span>正在运行EA</span>
+            <strong>6</strong>
+            <small>正常运行 6 个</small>
+          </div>
+        </article>
+        <article class="dash-stat-card">
+          <i class="signals"></i>
+          <div>
+            <span>今日信号</span>
+            <strong class="cyan">28</strong>
+            <small>触发 28 / 已处理 24</small>
+          </div>
+        </article>
+      </section>
+
+      <section class="dash-grid-top">
+        <article class="dash-panel dash-running">
+          <div class="dash-panel-head">
+            <h2>正在运行EA</h2>
+            <a>查看全部</a>
+          </div>
+          <table class="dash-table">
+            <thead>
+              <tr><th>EA名称</th><th>平台</th><th>账号ID</th><th>状态</th><th>最后心跳</th><th>配置版本</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr><td>TrendHunter Pro</td><td><em class="mt4">MT4</em></td><td>21004567</td><td><b>运行中</b></td><td>2025-07-01 10:24:18</td><td>v2.3.1</td><td>•••</td></tr>
+              <tr><td>Gold Scalper</td><td><em class="mt5">MT5</em></td><td>88012345</td><td><b>运行中</b></td><td>2025-07-01 10:24:21</td><td>v1.8.4</td><td>•••</td></tr>
+              <tr><td>Quantum EA</td><td><em class="mt4">MT4</em></td><td>21006789</td><td><b>运行中</b></td><td>2025-07-01 10:24:19</td><td>v3.0.2</td><td>•••</td></tr>
+              <tr><td>News Breakout</td><td><em class="mt5">MT5</em></td><td>88015678</td><td><b>运行中</b></td><td>2025-07-01 10:24:17</td><td>v1.4.7</td><td>•••</td></tr>
+              <tr><td>FX Grid Master</td><td><em class="mt4">MT4</em></td><td>21009988</td><td><b>运行中</b></td><td>2025-07-01 10:24:16</td><td>v2.1.0</td><td>•••</td></tr>
+              <tr><td>AI Trend Follow</td><td><em class="mt5">MT5</em></td><td>88017890</td><td><b>运行中</b></td><td>2025-07-01 10:24:20</td><td>v2.6.3</td><td>•••</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="dash-panel dash-donut-panel">
+          <div class="dash-panel-head">
+            <h2>EA运行状态分布</h2>
+          </div>
+          <div class="dash-donut-wrap">
+            <div class="dash-donut">
+              <strong>12</strong>
+              <span>总数</span>
+            </div>
+            <div class="dash-donut-legend">
+              <p><i class="green"></i><span>运行中</span><b>6 (50%)</b></p>
+              <p><i class="blue"></i><span>空闲中</span><b>3 (25%)</b></p>
+              <p><i class="orange"></i><span>错误</span><b>2 (16.7%)</b></p>
+              <p><i class="gray"></i><span>已停止</span><b>1 (8.3%)</b></p>
+            </div>
+          </div>
+          <a class="dash-detail-link">查看详情</a>
+        </article>
+      </section>
+
+      <section class="dash-grid-middle">
+        <article class="dash-panel dash-equity">
+          <div class="dash-panel-head">
+            <h2>账户净值曲线 <small>（示例数据）</small></h2>
+            <div class="dash-filter">
+              <button>所有账号</button>
+              <button>近 30 天</button>
+              <button class="active">净值</button>
+              <button>收益率</button>
+            </div>
+          </div>
+          <svg class="dash-line-chart" viewBox="0 0 650 280" aria-hidden="true">
+            <g stroke="#E5ECF5" stroke-width="1">
+              <line x1="55" y1="35" x2="625" y2="35"/><line x1="55" y1="80" x2="625" y2="80"/><line x1="55" y1="125" x2="625" y2="125"/><line x1="55" y1="170" x2="625" y2="170"/><line x1="55" y1="215" x2="625" y2="215"/>
+            </g>
+            <g fill="#50617A" font-family="Arial" font-size="12">
+              <text x="18" y="39">12,000</text><text x="18" y="84">11,000</text><text x="18" y="129">10,000</text><text x="24" y="174">9,000</text><text x="24" y="219">8,000</text><text x="24" y="264">7,000</text>
+            </g>
+            <path d="M58 235L78 203L96 187L116 196L136 174L154 191L176 164L196 176L218 145L238 159L258 132L278 146L300 128L320 136L342 104L362 110L382 92L404 113L424 120L444 103L464 108L486 94L506 116L526 102L546 80L566 70L586 82L606 58L624 42" fill="none" stroke="#0B63F6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M58 235L78 203L96 187L116 196L136 174L154 191L176 164L196 176L218 145L238 159L258 132L278 146L300 128L320 136L342 104L362 110L382 92L404 113L424 120L444 103L464 108L486 94L506 116L526 102L546 80L566 70L586 82L606 58L624 42V255H58Z" fill="#0B63F6" opacity=".12"/>
+          </svg>
+          <div class="dash-equity-stats">
+            <span>净值 <b>11,425.68</b><small>USD</small></span>
+            <span>收益 <b class="green">+1,425.68</b><small>USD</small></span>
+            <span>收益率 <b class="green">+14.26%</b></span>
+            <span>最大回撤 <b class="orange">8.32%</b></span>
+            <span>胜率 <b>62.73%</b></span>
+            <span>交易笔数 <b>256</b></span>
+          </div>
+        </article>
+
+        <article class="dash-panel dash-trade-data">
+          <h2>今日交易数据</h2>
+          <div class="dash-trade-grid">
+            <div><span>净利润 (USD)</span><b class="green">+382.56</b></div>
+            <div><span>收益率</span><b class="green">+1.28%</b></div>
+            <div><span>交易笔数</span><b>28</b></div>
+            <div><span>胜率</span><b>60.71%</b></div>
+            <div><span>盈利笔数</span><b>17</b></div>
+            <div><span>亏损笔数</span><b>11</b></div>
+            <div><span>最大盈利</span><b class="green">+156.30</b></div>
+            <div><span>最大亏损</span><b class="red">-78.40</b></div>
+            <div><span>平均盈亏比</span><b>1.68</b></div>
+          </div>
+          <p>数据统计截止：2025-07-01 23:59:59（服务器时间）</p>
+        </article>
+
+        <article class="dash-panel dash-reminders">
+          <div class="dash-panel-head">
+            <h2>最近提醒</h2>
+            <a>查看全部</a>
+          </div>
+          <div class="dash-reminder-list">
+            <div><i class="danger"></i><p><strong>Gold Scalper 发生错误</strong><span>账户 88012345（MT5）</span></p><time>10:24:18</time></div>
+            <div><i class="info"></i><p><strong>TrendHunter Pro 心跳恢复</strong><span>账户 21004567（MT4）</span></p><time>10:18:32</time></div>
+            <div><i class="warn"></i><p><strong>News Breakout 触发信号</strong><span>XAUUSD.m（MT5）</span></p><time>10:15:05</time></div>
+            <div><i class="info"></i><p><strong>AI Trend Follow 参数已更新</strong><span>账户 88017890（MT5）</span></p><time>09:58:47</time></div>
+            <div><i class="ok"></i><p><strong>FX Grid Master 平仓提醒</strong><span>账户 21009988（MT4）</span></p><time>09:45:12</time></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="dash-panel dash-quick">
+        <h2>快捷操作</h2>
+        <div class="dash-quick-grid">
+          <button><i class="download"></i><span><strong>下载EA</strong><small>下载已购买的EA到本地</small></span></button>
+          <button><i class="settings"></i><span><strong>设置参数</strong><small>调整EA参数配置</small></span></button>
+          <button><i class="link"></i><span><strong>绑定账号</strong><small>绑定 MT4/MT5 交易账号</small></span></button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

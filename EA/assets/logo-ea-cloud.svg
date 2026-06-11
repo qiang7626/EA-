@@ -1,0 +1,24 @@
+<svg width="160" height="96" viewBox="0 0 160 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cloudGradient" x1="20" y1="17" x2="132" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23A7FF"/>
+      <stop offset="1" stop-color="#075BE2"/>
+    </linearGradient>
+    <linearGradient id="lineGradient" x1="50" y1="62" x2="115" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24C6A0"/>
+      <stop offset="1" stop-color="#0B8F73"/>
+    </linearGradient>
+    <filter id="softShadow" x="0" y="0" width="160" height="96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0B4FBF" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <path d="M55.2 78H116.5C131.8 78 143.5 66.6 143.5 52.7C143.5 39.3 132.9 28.2 119.1 27.6C111.5 15.9 98.6 9 84.2 9C64.5 9 47.7 22.1 42.6 40C28.2 41.5 17 53.5 17 68C17 73.5 21.7 78 27.5 78H55.2Z" fill="white"/>
+    <path d="M55.2 78H116.5C131.8 78 143.5 66.6 143.5 52.7C143.5 39.3 132.9 28.2 119.1 27.6C111.5 15.9 98.6 9 84.2 9C64.5 9 47.7 22.1 42.6 40C28.2 41.5 17 53.5 17 68C17 73.5 21.7 78 27.5 78H55.2Z" stroke="url(#cloudGradient)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M49 65L66 55L82 60L113 34" stroke="url(#lineGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M101 34H113V46" stroke="#0B8F73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="49" cy="65" r="4.5" fill="#24C6A0"/>
+    <circle cx="66" cy="55" r="4.5" fill="#20B997"/>
+    <circle cx="82" cy="60" r="4.5" fill="#18A986"/>
+  </g>
+</svg>

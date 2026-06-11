@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>登录 - EA Cloud</title>
+    <meta name="description" content="登录 EA Cloud，一站式管理 MT4/MT5 EA 策略、授权、参数和运行数据。" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell">
+      <section class="auth-left" aria-label="EA Cloud 平台介绍">
+        <a class="auth-logo" href="./index.html"><span>EA Cloud</span></a>
+        <h1>一站式 EA 策略管理与数据服务平台</h1>
+
+        <div class="auth-trust">
+          <span class="trust-safe">安全合规</span>
+          <span class="trust-server">稳定可靠</span>
+          <span class="trust-lock">数据加密</span>
+          <span class="trust-user">隐私保护</span>
+        </div>
+
+        <div class="auth-promo-frame" aria-label="平台宣传图">
+          <div class="promo-card large">
+            <span class="promo-icon shield"></span>
+            <strong>EA授权校验</strong>
+            <small>授权状态与到期时间一目了然</small>
+            <div class="promo-table">
+              <p><span>Mean Reversion</span><b>已授权</b><em>2025-06-18</em></p>
+              <p><span>Breakout Pro</span><b>已授权</b><em>2025-07-21</em></p>
+              <p><span>Trend Follow</span><i>即将到期</i><em>2025-05-30</em></p>
+            </div>
+          </div>
+          <div class="promo-card">
+            <span class="promo-icon cloud"></span>
+            <strong>参数云端配置</strong>
+            <small>多版本参数管理，云端同步</small>
+            <div class="promo-lines"><i></i><i></i><i></i></div>
+          </div>
+          <div class="promo-card">
+            <span class="promo-icon bell"></span>
+            <strong>信号提醒</strong>
+            <small>关键事件实时推送</small>
+            <div class="promo-dots"><i></i><i></i><i></i></div>
+          </div>
+          <div class="promo-card chart">
+            <span class="promo-icon chart"></span>
+            <strong>运行数据</strong>
+            <small>运行情况可视化</small>
+            <svg viewBox="0 0 260 82" aria-hidden="true">
+              <path d="M8 65L32 42L54 54L78 28L102 48L128 22L154 60L184 34L210 46L238 24L254 32" />
+              <path class="area" d="M8 65L32 42L54 54L78 28L102 48L128 22L154 60L184 34L210 46L238 24L254 32V82H8Z" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="auth-risk">
+          <strong>!</strong>
+          <span>仅提供软件工具与数据管理服务，不构成投资建议，不承诺收益。</span>
+        </div>
+      </section>
+
+      <section class="auth-right" aria-label="登录">
+        <div class="auth-card">
+          <div class="auth-tabs">
+            <a class="active" href="./login.html">登录</a>
+            <a href="./register.html">注册</a>
+          </div>
+
+          <h2>登录EA Cloud</h2>
+          <form class="login-form">
+            <label class="auth-field">
+              <span class="field-icon user"></span>
+              <input type="text" placeholder="手机号或邮箱" autocomplete="username" />
+            </label>
+            <label class="auth-field">
+              <span class="field-icon lock"></span>
+              <input type="password" placeholder="密码" autocomplete="current-password" />
+              <i class="eye-icon"></i>
+            </label>
+            <div class="auth-code-row">
+              <label class="auth-field">
+                <input type="text" placeholder="验证码" autocomplete="one-time-code" />
+              </label>
+              <button type="button">获取验证码</button>
+            </div>
+            <label class="agreement-row">
+              <input type="checkbox" />
+              <span>我已阅读并同意《用户协议》《隐私政策》《风险揭示书》</span>
+            </label>
+            <button class="btn btn-primary auth-submit" type="button" onclick="location.href='./dashboard.html'">登录</button>
+          </form>
+
+          <div class="auth-links">
+            <a>忘记密码</a>
+            <a href="./register.html">免费注册</a>
+          </div>
+
+          <div class="auth-safe-card">
+            <span class="safe-icon"></span>
+            <div>
+              <strong>安全提示：我们不会要求您的 MT4/MT5 账户密码</strong>
+              <p>EA Cloud 不会索取或保存您的 MT4/MT5 账户密码，请妥善保管账户信息，谨防钓鱼网站与诈骗。</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="auth-footer">
+          <p>如需帮助，请通过官网在线客服与我们联系</p>
+          <p>© 2026 EA Cloud. 保留所有权利。</p>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

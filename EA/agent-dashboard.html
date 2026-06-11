@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>代理后台 - EA Cloud</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="agent-page">
+    <aside class="agent-side light">
+      <a class="agent-logo" href="./index.html"><img src="./assets/logo-ea-cloud.svg" alt="EA Cloud" /><span>EA Cloud</span></a>
+      <nav>
+        <a class="active"><i></i>代理概览</a>
+        <a><i></i>我的用户</a>
+        <a><i></i>会员订单</a>
+        <a><i></i>可用EA</a>
+        <a><i></i>套餐设置</a>
+        <a><i></i>首页配置</a>
+        <a><i></i>客服设置</a>
+        <a><i></i>数据报表</a>
+        <a><i></i>帮助中心</a>
+      </nav>
+      <div class="agent-info">
+        <strong>代理信息</strong>
+        <p>代理商A</p>
+        <p>UID：AGT10001</p>
+        <p>到期时间：2026-06-30</p>
+        <a>续费管理</a>
+      </div>
+      <button class="agent-switch">切换代理品牌</button>
+    </aside>
+
+    <main class="agent-main">
+      <header class="agent-top">
+        <div class="agent-title"><strong>代理后台</strong><b>智赢交易</b><span>agent.example.com</span></div>
+        <div class="agent-user"><i></i><em>8</em><span>帮助中心</span><b></b><strong>代理商A<small>超级管理员</small></strong></div>
+      </header>
+
+      <section class="agent-kpis">
+        <article><i class="users"></i><span>有效会员</span><strong>1,256</strong><small>较昨日 <b>+38</b></small></article>
+        <article><i class="orders"></i><span>今日订单</span><strong>86</strong><small>较昨日 +12</small></article>
+        <article><i class="cube"></i><span>可售EA</span><strong>18</strong><small>较昨日 +0</small></article>
+        <article><i class="renew"></i><span>待续费用户</span><strong>127</strong><small>7天内到期 43</small></article>
+        <article><i class="audit"></i><span>内容审核状态</span><strong class="orange">2 待审核</strong><small>1 已驳回</small></article>
+      </section>
+
+      <section class="agent-layout">
+        <article class="agent-card brand-card">
+          <div class="agent-card-head"><h2>我的品牌</h2><a>编辑设置</a></div>
+          <div class="brand-row logo"><span>品牌 Logo</span><b>Z</b><strong>智赢交易<small>专注交易科技</small></strong></div>
+          <div class="brand-row"><span>品牌主色</span><em></em><strong>#1E6CFB</strong></div>
+          <div class="brand-row"><span>品牌域名</span><strong>agent.example.com</strong><a>访问网站</a></div>
+          <div class="brand-row"><span>客服邮箱</span><strong>support@agent.example.com</strong></div>
+          <div class="brand-row"><span>客服在线</span><strong class="green">已启用</strong><a>设置</a></div>
+          <div class="brand-row"><span>客服 WhatsApp</span><strong>+86 138 0000 0000</strong><a>设置</a></div>
+          <div class="brand-row"><span>客服工作时间</span><strong>周一至周日 09:00 - 22:00</strong><a>设置</a></div>
+        </article>
+
+        <article class="agent-card ea-card wide">
+          <div class="agent-card-head"><h2>可用EA</h2><a>管理可用EA</a></div>
+          <table class="agent-table">
+            <thead><tr><th>EA名称</th><th>类型</th><th>平台</th><th>可售等级</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td>TrendHunter Pro</td><td><em>趋势跟踪</em></td><td>MT4/MT5</td><td>基础版，专业版，企业版</td><td><b>上架中</b></td><td><a>管理</a></td></tr>
+              <tr><td>Alpha Scalper</td><td><em class="green">高频短线</em></td><td>MT4</td><td>基础版，专业版</td><td><b>上架中</b></td><td><a>管理</a></td></tr>
+              <tr><td>Breakout Hunter</td><td><em>突破交易</em></td><td>MT4/MT5</td><td>基础版，专业版，企业版</td><td><b>上架中</b></td><td><a>管理</a></td></tr>
+              <tr><td>Grid Trader</td><td><em class="orange">网格交易</em></td><td>MT4</td><td>基础版，专业版</td><td><b>上架中</b></td><td><a>管理</a></td></tr>
+              <tr><td>Night Owl</td><td><em class="purple">波段交易</em></td><td>MT5</td><td>专业版，企业版</td><td><span>已下架</span></td><td><a>管理</a></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="agent-card order-card">
+          <div class="agent-card-head"><h2>会员订单 <small>（最近7天）</small></h2><a>查看全部订单</a></div>
+          <div class="order-metrics"><span>订单总数<b>608</b></span><span>已支付<b>546</b></span><span>待支付<b class="orange">42</b></span><span>已退款<b class="red">20</b></span></div>
+          <svg viewBox="0 0 520 160"><path d="M12 118L72 88L132 48L192 112L252 94L312 116L372 48L432 92L500 40" fill="none" stroke="#0B63F6" stroke-width="4"/><path d="M12 118L72 88L132 48L192 112L252 94L312 116L372 48L432 92L500 40V160H12Z" fill="#0B63F6" opacity=".12"/></svg>
+        </article>
+
+        <article class="agent-card users-card">
+          <div class="agent-card-head"><h2>我的用户 <small>（最近7天新增）</small></h2><a>查看用户</a></div>
+          <div class="user-metrics"><span>新增用户<b>78</b></span><span>活跃用户<b>1,032</b></span><span>用户总数<b>1,668</b></span></div>
+          <div class="agent-donut"><strong>1,668</strong><span>用户总数</span></div>
+        </article>
+
+        <article class="agent-card audit-card">
+          <div class="agent-card-head"><h2>内容审核状态</h2><a>提交审核</a></div>
+          <table class="agent-table small">
+            <tbody>
+              <tr><td>首页轮播图</td><td><em class="orange">待审核</em></td><td>提交审核</td></tr>
+              <tr><td>首页宣传语</td><td><em class="green">已通过</em></td><td>查看</td></tr>
+              <tr><td>会员套餐介绍</td><td><em class="orange">待审核</em></td><td>提交审核</td></tr>
+              <tr><td>风险提示声明</td><td><em class="green">已通过</em></td><td>查看</td></tr>
+              <tr><td>帮助中心文案</td><td><em class="red">已驳回</em></td><td>查看原因</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <div class="agent-warning"><span>代理展示内容需遵守平台宣传规范，不得承诺收益。</span><button>查看平台宣传规范</button></div>
+      <footer class="agent-footer">© 2026 EA Cloud. 保留所有权利。　　用户协议　｜　隐私政策　｜　风险提示书</footer>
+    </main>
+  </body>
+</html>
